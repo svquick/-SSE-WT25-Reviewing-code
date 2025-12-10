@@ -1,0 +1,12 @@
+{
+  "L": 1.0,
+  "T": 0.1,
+  "nx": 51,
+  "nt": 5000,
+  "alpha": 1.0e-4,
+  "bc_left": 0.0,
+  "bc_right": 0.0,
+  "initial": "sin",
+  "initial_amp": 100.0,
+  "output_interval": 500
+}
